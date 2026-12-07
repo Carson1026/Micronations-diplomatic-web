@@ -31,13 +31,13 @@ configuration:
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#15171a"
-        lightgray: "#33373d"
-        gray: "#9aa0a8"
-        darkgray: "#e2e0d8"
-        dark: "#f6f4ee"
+        light: "#1c1c1c"
+        lightgray: "#333333"
+        gray: "#3f3f3f"
+        darkgray: "#b3b3b3"
+        dark: "#d9d9d9"
         secondary: "#8fd6ae"
-        tertiary: "#f0c05a"
+        tertiary: "#9c3bea"
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
 plugins:
